@@ -22,6 +22,7 @@ td {
   gap: 80px;
   align-items: center;
   justify-content: center;
+  background-color: #ffffff;
 }
 .nav-links {
   font-size: 40px;
