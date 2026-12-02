@@ -7,9 +7,10 @@ body {
     display: inline-block;
     text-align: left;
     background-color: #ffffff;
-    margin: 20px auto;
     padding: 20px;
     border-radius: 10px;
+    position: relative;
+    top: 200px;
 }
 .textarea {
     resize: none;
@@ -22,21 +23,12 @@ h2 {
     color : black;
 }
 .header {
-<<<<<<< HEAD
-  display: flex;
-  flex-direction: row;
-  gap: 80px;
-  align-items: center;
-  justify-content: center;
-  background-color: #ffffff;
-=======
     background-color: #ffffff;
     display: flex;
     flex-direction: row;
     gap: 80px;
     align-items: center;
     justify-content: center;
->>>>>>> 2962de0b528550319200bde0693193f9a830716f
 }
 .nav-links {
     font-size: 40px;

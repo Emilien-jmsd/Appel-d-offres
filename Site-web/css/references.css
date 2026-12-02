@@ -1,9 +1,5 @@
 body {
   background-color: #066dc2;
-<<<<<<< HEAD
-  padding: 0;
-=======
->>>>>>> 2962de0b528550319200bde0693193f9a830716f
 }
 table {
   background-color: #ffffff;
@@ -27,15 +23,9 @@ partenaire {
   align-items: center;
   gap: 20px;
   margin-top: 20px;
-<<<<<<< HEAD
-  background-color: #ffffff;
 }
 
-p1 {
-=======
-}
 p {
->>>>>>> 2962de0b528550319200bde0693193f9a830716f
   border: 1px solid black;
   text-align: center;
   text-decoration: underline;
@@ -54,7 +44,6 @@ h1 {
   gap: 80px;
   align-items: center;
   justify-content: center;
-  background-color: #ffffff;
 }
 .nav-links {
   font-size: 40px;
@@ -65,5 +54,4 @@ h1 {
   text-align: center;
   align-items: center;
   justify-content: center;
-  background-color: #ffffff;
 }
