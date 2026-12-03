@@ -17,6 +17,7 @@ td {
   border: 1px solid black;
 }
 .header {
+  border-radius: 10px;
   display: flex;
   flex-direction: row;
   gap: 80px;
@@ -43,11 +44,15 @@ h1 {
   color: black;
 }
 footer {
+  border-radius: 10px;
+  background-color: #ffffff;
   color: black;
   text-align: center;
   padding: 10px;
   bottom: 0;
-  width: 100%;
+  margin-top: 20px;
+  margin: 0 auto;
+  width: 70%;
 }
 a {
   text-decoration: none;

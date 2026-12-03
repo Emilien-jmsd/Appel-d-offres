@@ -44,7 +44,6 @@ p {
 
 p1 {
   text-align: center;
-  text-decoration: underline;
   color: black;
   background-color: #ffffff;
 }
@@ -79,4 +78,15 @@ a {
 a:hover {
   color: rgb(6, 142, 184);
   text-decoration: underline;
+}
+footer {
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: black;
+  text-align: center;
+  padding: 10px;
+  bottom: 0;
+  margin-top: 20px;
+  margin: 0 auto;
+  width: 70%;
 }
