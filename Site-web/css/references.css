@@ -10,6 +10,15 @@ table {
   margin: 0 auto;
 }
 
+table2 {
+  background-color: #ffffff;
+  border: 1px solid black;
+  border-collapse: collapse;
+  width: 800px;
+  height: 300px;
+  margin: 0 auto;
+}
+
 td {
   border: 1px solid black;
   text-align: center;
@@ -32,6 +41,16 @@ p {
   color: black;
   background-color: #ffffff;
 }
+
+p1 {
+  border: 5px solid #066dc2;
+  text-align: center;
+  text-decoration: underline;
+  color: black;
+  background-color: #ffffff;
+	padding: 20px;
+}
+
 h1 {
   text-align: center;
   text-decoration: underline;
