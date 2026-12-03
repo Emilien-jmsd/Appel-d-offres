@@ -53,6 +53,8 @@ footer {
   margin-top: 20px;
   margin: 0 auto;
   width: 70%;
+  position: relative;
+  top: 100px;
 }
 a {
   text-decoration: none;
